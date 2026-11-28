@@ -40,8 +40,8 @@ export function RentalHighlights() {
             <p className="mt-3 text-sm sm:text-base">Save 10% on select rental cars — look for the Genius label.</p>
             <p className="mt-2 text-xs text-muted-foreground">Preview promotion only. No Genius programme or rental discount is currently available.</p>
             <div className="mt-5 flex flex-wrap gap-3">
-              <Button asChild className="motion-safe:transition-transform motion-safe:hover:-translate-y-0.5"><Link to="/auth" search={{ mode: "signin" }}>Sign in</Link></Button>
-              <Button asChild variant="ghost" className="text-primary motion-safe:transition-transform motion-safe:hover:-translate-y-0.5"><Link to="/auth" search={{ mode: "register" }}>Register</Link></Button>
+              <Button asChild className="motion-safe:transition-transform motion-safe:hover:-translate-y-0.5"><Link to="/auth" search={{ mode: "signin", redirect: "/car-rental" }}>Sign in</Link></Button>
+              <Button asChild variant="ghost" className="text-primary motion-safe:transition-transform motion-safe:hover:-translate-y-0.5"><Link to="/auth" search={{ mode: "register", redirect: "/car-rental" }}>Register</Link></Button>
             </div>
           </div>
           <Gift aria-hidden="true" className="hidden size-24 shrink-0 text-primary sm:block" strokeWidth={1.5} />

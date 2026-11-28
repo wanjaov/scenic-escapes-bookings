@@ -39,10 +39,10 @@ export function TravelMoreSection() {
             <GiftBox />
           </div>
           <div className="mt-5 flex flex-wrap gap-3">
-            <Link to="/auth" search={{ mode: "signin" }} className="rounded-full bg-primary px-6 py-2.5 text-sm font-medium text-primary-foreground transition hover:-translate-y-0.5 hover:bg-primary/90">
+            <Link to="/auth" search={{ mode: "signin", redirect: "/" }} className="rounded-full bg-primary px-6 py-2.5 text-sm font-medium text-primary-foreground transition hover:-translate-y-0.5 hover:bg-primary/90">
               Sign in
             </Link>
-            <Link to="/auth" search={{ mode: "register" }} className="rounded-full border border-primary px-6 py-2.5 text-sm font-medium text-primary transition hover:-translate-y-0.5 hover:bg-secondary">
+            <Link to="/auth" search={{ mode: "register", redirect: "/" }} className="rounded-full border border-primary px-6 py-2.5 text-sm font-medium text-primary transition hover:-translate-y-0.5 hover:bg-secondary">
               Register
             </Link>
           </div>
